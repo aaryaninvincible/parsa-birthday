@@ -4,6 +4,10 @@ A handcrafted, interactive cottagecore birthday scrapbook website created with l
 
 ![Aesthetic](assets/stickers/tulips_bouquet.png)
 
+## Where to start
+
+Review the scrapbook on a phone before sharing. Replace personal media and check the visibility of the deployment URL.
+
 ## ✨ Features
 
 - **🎁 3D Interactive Gift Box Unboxing**: Initial surprise overlay that unfolds with confetti and automatically begins playing their friendship anthem.
